@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "database.json",
+      "maxDuration": 30
+    }
+  }
+}
