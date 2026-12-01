@@ -1,0 +1,21 @@
+{
+  "name": "Agent Ai - Bella",
+  "short_name": "Bella AI",
+  "description": "Hermes Agent AI untuk Coding, Tugas, Video Editing, dan Kebutuhan Sehari-hari",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0705",
+  "theme_color": "#1F150F",
+  "icons": [
+    {
+      "src": "/xata.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/xata.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
