@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "usr_owner_001",
+      "username": "owner",
+      "name": "Owner Xata",
+      "password": "owner123",
+      "role": "owner",
+      "xp": 9900,
+      "level": 100,
+      "bio": "Pemilik & Pengendali Utama Agent Ai - Bella",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "apiKeys": [
+    {
+      "id": "key_xata_primary",
+      "label": "Xata Router Primary (Hermes)",
+      "endpoint": "https://api-appsheetrouter.qxifii.easypanel.host/v1",
+      "key": "sk-d96c5ad3c5aa7273-dqxkuk-e29249a4",
+      "model": "gpt-4o-mini",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "histories": []
+}
